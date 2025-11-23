@@ -1,0 +1,17 @@
+[project]
+name = "otto"
+version = "0.1.0"
+description = "CLI tool that figues things out from a specifc git repo...a REPO MAN, if you will."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "typer>=0.9",
+    "rich>=13",
+    "GitPython>=3.1",
+    "requests>=2.31",
+    "python-dotenv>=1.0",
+    "openai>=2.8.1"
+]
+
+[project.scripts]
+otto = "main.command_line:app"
